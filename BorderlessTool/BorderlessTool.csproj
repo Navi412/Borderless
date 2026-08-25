@@ -11,8 +11,14 @@
     <!-- Necesario para que GetWindowRect / MonitorFromWindow / GetMonitorInfo
          devuelvan coordenadas reales y no las "virtualizadas" por el escalado
          DPI que Windows aplica a apps no conscientes de DPI. Sin esto, en
-         monitores con distinta escala el borderless queda mal encajado. -->
-    <ApplicationManifest>app.manifest</ApplicationManifest>
+         monitores con distinta escala el borderless queda mal encajado.
+         Vía de la propiedad del proyecto (no manifest): es la forma idiomática
+         en .NET 6+ WinForms, la que espera ApplicationConfiguration.Initialize(). -->
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <AssemblyName>BorderlessTool</AssemblyName>
+    <Product>Borderless Tool</Product>
   </PropertyGroup>
 
 </Project>
