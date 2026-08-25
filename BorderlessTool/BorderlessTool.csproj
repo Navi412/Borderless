@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>BorderlessTool</RootNamespace>
+
+    <!-- Necesario para que GetWindowRect / MonitorFromWindow / GetMonitorInfo
+         devuelvan coordenadas reales y no las "virtualizadas" por el escalado
+         DPI que Windows aplica a apps no conscientes de DPI. Sin esto, en
+         monitores con distinta escala el borderless queda mal encajado. -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+</Project>
